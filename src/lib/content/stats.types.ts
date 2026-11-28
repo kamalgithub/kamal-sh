@@ -6,6 +6,8 @@ export interface Stat {
 	label: string;
 	value: string;
 	icon: StatIcon;
+	/** Gets the highlighter band: reserve for the one or two figures a visitor should not miss. */
+	featured?: boolean;
 	/** When a manually-tracked value was last verified. Omitted for derived stats, which are always current. */
 	asOf?: string;
 }

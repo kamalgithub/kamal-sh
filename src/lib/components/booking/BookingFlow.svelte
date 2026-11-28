@@ -1,4 +1,6 @@
 <script lang="ts">
+	import SectionHeading from '$lib/components/primitives/SectionHeading.svelte';
+	import IconCalendar from '$lib/components/icons/IconCalendar.svelte';
 	import { onMount } from 'svelte';
 	import { enhance } from '$app/forms';
 	import { getBookableDates } from '$lib/utils/getBookableDates';
@@ -215,7 +217,7 @@
 </svelte:head>
 
 <div>
-	<h2 class="mb-4 font-display text-h2 font-medium text-text">{copy.heading}</h2>
+	<SectionHeading icon={IconCalendar} class="mb-4">{copy.heading}</SectionHeading>
 
 	{#if form?.bookingSuccess}
 		<p class="text-body text-text" role="status">{copy.successMessage}</p>
@@ -238,7 +240,7 @@
 						>
 							<span class="block rotate-180"><IconArrowRight size={16} /></span>
 						</button>
-						<p class="font-display text-body font-medium text-text">{monthLabel}</p>
+						<p class="text-body font-medium text-text">{monthLabel}</p>
 						<button
 							type="button"
 							onclick={goToNextMonth}

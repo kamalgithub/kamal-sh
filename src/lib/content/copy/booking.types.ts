@@ -37,4 +37,7 @@ export interface BookingCopy {
 	notConfiguredError: string;
 	verificationFailedError: string;
 	bookingFailedError: string;
+	/** Shown instead of the wizard when on-site booking is unavailable. */
+	directBookingNote: string;
+	directBookingLabel: string;
 }

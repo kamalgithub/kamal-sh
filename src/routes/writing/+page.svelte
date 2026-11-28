@@ -1,4 +1,6 @@
 <script lang="ts">
+	import SectionHeading from '$lib/components/primitives/SectionHeading.svelte';
+	import IconPlay from '$lib/components/icons/IconPlay.svelte';
 	import posts from '$lib/content/writing/posts.generated.json';
 	import videos from '$lib/content/youtube/videos.generated.json';
 	import { profile } from '$lib/content/profile';
@@ -29,18 +31,22 @@
 
 <Section tint={1}>
 	<Container>
-		<PageHeading icon={IconPen} heading={writingCopy.heading} />
-		<p class="mt-5 max-w-2xl text-body text-text-muted">{writingCopy.intro}</p>
-		<div class="mt-6 max-w-md">
-			<p class="mb-2 text-small font-medium text-text">{newsletterCopy.heading}</p>
-			<NewsletterSubscribeForm copy={newsletterCopy} />
+		<div class="grid gap-10 md:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] md:items-end md:gap-16">
+			<div>
+				<PageHeading icon={IconPen} heading={writingCopy.heading} showMark={false} />
+				<p class="mt-5 max-w-2xl text-body text-text-muted">{writingCopy.intro}</p>
+			</div>
+			<div>
+				<p class="mb-2 text-small font-medium text-text">{newsletterCopy.heading}</p>
+				<NewsletterSubscribeForm copy={newsletterCopy} />
+			</div>
 		</div>
 	</Container>
 </Section>
 <Section>
 	<Container>
 		<div class="mb-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-			<h2 class="font-display text-h2 font-medium text-text">{writingCopy.readHeading}</h2>
+			<SectionHeading icon={IconPen} class="">{writingCopy.readHeading}</SectionHeading>
 			{#if blogUrl}
 				<!-- eslint-disable svelte/no-navigation-without-resolve -- external URL, not an internal route -->
 				<a href={blogUrl} target="_blank" rel="noopener" class={LINK_CLASS}>
@@ -56,7 +62,7 @@
 <Section>
 	<Container>
 		<div class="mb-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-			<h2 class="font-display text-h2 font-medium text-text">{writingCopy.watchHeading}</h2>
+			<SectionHeading icon={IconPlay} class="">{writingCopy.watchHeading}</SectionHeading>
 			<!-- eslint-disable svelte/no-navigation-without-resolve -- external URL, not an internal route -->
 			<a href={profile.links.youtube} target="_blank" rel="noopener" class={LINK_CLASS}>
 				{writingCopy.watchChannelLabel}

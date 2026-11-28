@@ -1,0 +1,117 @@
+/*
+ * The oscilloscope world for the Home page (see .impeccable/surfaces/src-routes-page-svelte.md).
+ * Applied with the `scope` class on a wrapper: every token below overrides the site tokens for
+ * that subtree only, so existing components recolour without edits. Always dark — an instrument
+ * screen does not follow the OS theme. Neutral graphite ground and white light on the grid; amber is the only
+ * colour and carries readouts and the primary action.
+ */
+.scope {
+	color-scheme: dark;
+	--color-bg: #08090b;
+	--color-surface: #0f1115;
+	--color-border: #23262c;
+	--color-border-strong: #666b75;
+	--color-text: #ecebe6;
+	--color-text-muted: #a8abb2;
+	--color-accent: #ffb43a;
+	--color-mark: rgb(255 180 58 / 0.28);
+	--color-success: #ffb43a;
+	--color-grid: rgb(255 255 255 / 0.06);
+	--color-tint-1: #0a0b0e;
+	--color-tint-2: #0b0d10;
+	--color-tint-3: #0d0f13;
+	--font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+	--scope-trace: #ecebe6;
+	background-color: var(--color-bg);
+	color: var(--color-text);
+	font-weight: 400;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* Ten divisions across, eight down, with fine ticks on the centre axes: the single grid the whole
+   hero is measured against. Sized in percent so it stays square-ish at any width. */
+@utility graticule {
+	background-image:
+		linear-gradient(to right, var(--color-grid) 1px, transparent 1px),
+		linear-gradient(to bottom, var(--color-grid) 1px, transparent 1px);
+	background-size: 10% 12.5%;
+	background-position: -0.5px -0.5px;
+}
+
+/* Etched instrument edge for panels: a hairline in the strong border colour and a recessed inner line. */
+@utility bezel {
+	border: 1px solid var(--color-border-strong);
+	box-shadow:
+		inset 0 0 0 3px var(--color-bg),
+		inset 0 0 0 4px var(--color-border);
+}
+
+/* Instrument label: condensed caps. Only for short labels, never running text. */
+@utility instrument {
+	font-family: var(--font-display);
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+}
+
+::selection {
+	background: var(--color-mark);
+}
+
+/* Interactive icons (see LiveIcon.svelte). Every stroke is a dashed line 100 units long: pending
+   hides it, and it draws in once when scrolled into view. Hover, keyboard focus and tap redraw it
+   and shift its colour to white. Nothing scales or moves. With no JS or reduced motion the
+   data-state hook never hides anything, so the icon is simply drawn. */
+.live-icon svg :is(path, circle, rect, line, polyline, polygon) {
+	stroke-dasharray: 100;
+	transition: stroke-dashoffset 640ms var(--ease-standard);
+}
+.live-icon[data-state='pending'] svg :is(path, circle, rect, line, polyline, polygon) {
+	stroke-dashoffset: 100;
+}
+.live-icon {
+	transition:
+		color var(--duration-fast) var(--ease-standard),
+		opacity var(--duration-base) var(--ease-standard);
+}
+/* Round line caps leave a dot at a fully hidden dash, so an undrawn icon is also fully transparent. */
+.live-icon[data-state='pending'] {
+	opacity: 0;
+}
+@keyframes icon-redraw {
+	from {
+		stroke-dashoffset: 100;
+	}
+}
+:is(.live-host, a, button):is(:hover, :focus-visible, :active) .live-icon {
+	color: var(--scope-trace);
+}
+:is(.live-host, a, button):is(:hover, :focus-visible, :active)
+	.live-icon
+	svg
+	:is(path, circle, rect, line, polyline, polygon) {
+	animation: icon-redraw 520ms var(--ease-standard);
+}
+@media (hover: none) {
+	/* Touch: hover sticks after a tap, so only the press itself redraws. */
+	:is(.live-host, a, button):hover:not(:active) .live-icon {
+		color: inherit;
+	}
+	:is(.live-host, a, button):hover:not(:active)
+		.live-icon
+		svg
+		:is(path, circle, rect, line, polyline, polygon) {
+		animation: none;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	.live-icon svg :is(path, circle, rect, line, polyline, polygon) {
+		stroke-dashoffset: 0 !important;
+		transition: none;
+		animation: none !important;
+	}
+}
+/* Icons on a filled button keep the button's own text colour (white on amber would not read). */
+.live-icon.live-keep {
+	color: inherit !important;
+}

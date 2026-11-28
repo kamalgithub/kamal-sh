@@ -48,3 +48,22 @@
 	font-style: normal;
 	font-display: swap;
 }
+
+/* JetBrains Mono (SIL OFL, via Google Fonts) — latin subset, one variable file. Used only for
+   data and measurement: stat values, dates, build info, the logo prompt. */
+@font-face {
+	font-family: 'JetBrains Mono';
+	src: url('/fonts/JetBrainsMono-Variable.woff2') format('woff2');
+	font-weight: 400 500;
+	font-style: normal;
+	font-display: swap;
+}
+
+/* Condensed instrument caps for the Home page's oscilloscope world (OFL, Google Fonts; variable, latin). */
+@font-face {
+	font-family: 'Big Shoulders Display';
+	src: url('/fonts/big-shoulders-display-latin.woff2') format('woff2');
+	font-weight: 100 900;
+	font-style: normal;
+	font-display: swap;
+}

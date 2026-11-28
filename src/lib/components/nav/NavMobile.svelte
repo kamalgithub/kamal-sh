@@ -22,7 +22,7 @@
 </script>
 
 <div
-	class="sticky top-0 z-40 flex items-center justify-between border-b border-border bg-bg px-4 py-3 md:hidden"
+	class="scope sticky top-0 z-40 flex items-center justify-between border-b border-border bg-bg px-4 py-3 md:hidden"
 >
 	<a
 		href={resolve('/')}
@@ -61,7 +61,7 @@
 
 <dialog
 	bind:this={dialogEl}
-	class="m-0 h-dvh max-h-none w-full max-w-none bg-bg p-0 backdrop:bg-bg/80"
+	class="scope m-0 h-dvh max-h-none w-full max-w-none bg-bg p-0 text-text backdrop:bg-bg/80"
 >
 	<div class="flex h-full flex-col">
 		<div class="flex items-center justify-between px-4 py-3">
@@ -93,7 +93,9 @@
 					href={link.href}
 					onclick={closeMenu}
 					aria-current={active ? 'page' : undefined}
-					class="py-3 text-2xl font-medium {active ? 'text-accent' : 'text-text'}"
+					class="py-3 font-display text-5xl leading-none font-semibold uppercase {active
+						? 'text-accent'
+						: 'text-text'}"
 				>
 					{link.label}
 				</a>

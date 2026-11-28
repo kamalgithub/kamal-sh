@@ -1,4 +1,8 @@
 <script lang="ts">
+	import SectionHeading from '$lib/components/primitives/SectionHeading.svelte';
+	import IconGraduationCap from '$lib/components/icons/IconGraduationCap.svelte';
+	import IconBriefcase from '$lib/components/icons/IconBriefcase.svelte';
+	import IconShield from '$lib/components/icons/IconShield.svelte';
 	import { profile } from '$lib/content/profile';
 	import { experience } from '$lib/content/experience';
 	import { education } from '$lib/content/education';
@@ -8,6 +12,7 @@
 	import { buildCareerTimeline } from '$lib/utils/buildCareerTimeline';
 	import Container from '$lib/components/primitives/Container.svelte';
 	import Section from '$lib/components/primitives/Section.svelte';
+	import Card from '$lib/components/primitives/Card.svelte';
 	import PageHeading from '$lib/components/primitives/PageHeading.svelte';
 	import SeoHead from '$lib/components/seo/SeoHead.svelte';
 	import IconUser from '$lib/components/icons/IconUser.svelte';
@@ -20,7 +25,7 @@
 
 	let { data }: PageProps = $props();
 	const featuredTestimonials = testimonials.slice(0, 3);
-	const careerTimeline = buildCareerTimeline(experience, education, certifications);
+	const careerTimeline = buildCareerTimeline(experience, [], []);
 </script>
 
 <SeoHead title="About" description={profile.tagline} />
@@ -33,23 +38,27 @@
 </Section>
 <Section>
 	<Container>
-		<h2 class="mb-6 font-display text-h2 font-medium text-text">
-			{aboutCopy.careerTimelineHeading}
-		</h2>
-		<CareerTimeline entries={careerTimeline} />
+		<div class="grid gap-3 md:grid-cols-3 md:gap-4">
+			<Card class="md:col-span-2">
+				<SectionHeading icon={IconBriefcase} class="mb-6">
+					{aboutCopy.careerTimelineHeading}
+				</SectionHeading>
+				<CareerTimeline entries={careerTimeline} />
+			</Card>
+			<Card>
+				<SectionHeading icon={IconGraduationCap} class="mb-6">
+					{aboutCopy.educationHeading}
+				</SectionHeading>
+				<EducationList entries={education} />
+			</Card>
+		</div>
 	</Container>
 </Section>
 <Section>
 	<Container>
-		<h2 class="mb-6 font-display text-h2 font-medium text-text">{aboutCopy.educationHeading}</h2>
-		<EducationList entries={education} />
-	</Container>
-</Section>
-<Section>
-	<Container>
-		<h2 class="mb-6 font-display text-h2 font-medium text-text">
+		<SectionHeading icon={IconShield}>
 			{aboutCopy.certificationsHeading} ({certifications.length})
-		</h2>
+		</SectionHeading>
 		<CertificationsGrid {certifications} />
 	</Container>
 </Section>

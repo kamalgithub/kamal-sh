@@ -21,19 +21,27 @@
 	font-weight: 300;
 
 	/* Color — dark is the default. True neutral grays throughout (no warm cast). */
-	--color-bg: #0a0a0a;
-	--color-surface: #131313;
-	--color-border: #262626;
+	--color-bg: #08090b;
+	--color-surface: #0f1115;
+	--color-border: #23262c;
 	/* Functional boundaries (Card, form inputs, booking picker buttons) — --color-border
 	   alone is a decorative hairline (~1.3:1) that WCAG exempts for pure content dividers,
 	   but a boundary that's the only cue an input/panel exists needs real contrast.
 	   Verified ~3.15:1 against --color-bg via the relative-luminance formula. */
-	--color-border-strong: #606060;
-	--color-text: #ebebeb;
-	--color-text-muted: #9a9a9a;
+	--color-border-strong: #666b75;
+	--color-text: #ecebe6;
+	--color-text-muted: #a8abb2;
 	/* Blueprint/cyanotype blue — a deliberate nod to technical drawings, not generic SaaS
 	   indigo. Used flat, as text/links/rules only — never as a button fill or a glow. */
-	--color-accent: #5c82ff;
+	--color-accent: #ffb43a;
+	/* Highlighter-pen yellow: a translucent band behind the few figures that matter. Never text colour. */
+	--color-mark: rgb(255 180 58 / 0.28);
+	/* Passing/complete state (the green check in CI-style mock UIs) and an opaque marker yellow
+	   for the thin brand stripe. Both are state/brand marks, never body or link colour. */
+	--color-success: #ffb43a;
+	--color-marker-solid: #d9b92e;
+	/* Graph-paper rule for the hero backdrop only. */
+	--color-grid: rgb(255 255 255 / 0.06);
 	/* Functional, not decorative — form validation feedback. Different values per mode
 	   because a single red doesn't clear WCAG AA against both a near-black and a
 	   near-white background — verified via the relative-luminance formula. */
@@ -42,29 +50,35 @@
 	   --color-bg and --color-surface, pure lightness only (no hue, matching "no warm cast"
 	   above). Gives each top-level page's opening Section a faint identity without reading
 	   as a deliberate color choice. Never used for anything with meaning (state, emphasis). */
-	--color-tint-1: #0c0c0c;
-	--color-tint-2: #0e0e0e;
-	--color-tint-3: #101010;
+	--color-tint-1: #0a0b0e;
+	--color-tint-2: #0b0d10;
+	--color-tint-3: #0d0f13;
 
 	/* Typography */
-	--font-display: 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
+	--font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
 	--font-body: 'Switzer', ui-sans-serif, system-ui, sans-serif;
 	/* Native monospace stack, no self-hosted file — used sparingly for the "$" terminal-prompt
 	   framing on the logo and similar CLI-flavored moments, not as a body/UI font. */
-	--font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+	--font-mono:
+		'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
 
-	--text-display: clamp(2.75rem, 7vw, 5.5rem);
-	--text-display--line-height: 1;
-	--text-h1: clamp(2rem, 4vw, 3rem);
+	--text-display: clamp(2.5rem, 5.4vw, 4.75rem);
+	--text-display--line-height: 1.04;
+	--text-h1: clamp(2rem, 4vw, 3.25rem);
 	--text-h1--line-height: 1.1;
-	--text-h2: clamp(1.5rem, 3vw, 2.25rem);
+	--text-h2: clamp(1.625rem, 3vw, 2.375rem);
 	--text-h2--line-height: 1.15;
 	--text-body: clamp(1rem, 1.2vw, 1.125rem);
 	--text-body--line-height: 1.6;
-	--text-small: clamp(0.8125rem, 1vw, 0.875rem);
+	--text-small: clamp(0.875rem, 1vw, 0.9375rem);
 	--text-small--line-height: 1.5;
 
 	/* Motion — never animate transform/position on interactive elements (see CLAUDE.md) */
+	/* Bento tile corner — one radius for every tile so the grid reads as a single system. */
+	--radius-tile: 1.25rem;
+	/* Lift under the mock-UI windows inside feature cells: offset and soft blur, never a halo. */
+	--shadow-mock: 0 10px 30px -14px rgb(0 0 0 / 0.35);
+
 	--ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
 	--duration-fast: 120ms;
 	--duration-base: 200ms;
@@ -77,20 +91,24 @@
 		-webkit-font-smoothing: auto;
 		-moz-osx-font-smoothing: auto;
 		font-weight: 400;
-		--color-bg: #fafafa;
-		--color-surface: #ffffff;
-		--color-border: #e2e2e2;
+		--color-bg: #f5f4ef;
+		--color-surface: #fcfbf8;
+		--color-border: #dedbd2;
 		/* Verified ~3.49:1 against --color-bg — the previous single --color-border value
 		   was ~1.24:1 in light mode, effectively invisible on Card/inputs. See the
 		   dark-mode comment above for why this is a separate token from the hairline. */
-		--color-border-strong: #868686;
-		--color-text: #121212;
-		--color-text-muted: #6b6b6b;
-		--color-accent: #2544b0;
+		--color-border-strong: #85816f;
+		--color-text: #16181d;
+		--color-text-muted: #57544c;
+		--color-accent: #1e3fd0;
+		--color-mark: rgb(255 214 10 / 0.55);
+		--color-success: #1a7f37;
+		--color-marker-solid: #e0b400;
+		--color-grid: rgb(22 24 29 / 0.06);
 		--color-error: #dc2626;
-		--color-tint-1: #fbfbfb;
-		--color-tint-2: #f8f8f8;
-		--color-tint-3: #f6f6f6;
+		--color-tint-1: #f2f1ea;
+		--color-tint-2: #efeee6;
+		--color-tint-3: #ecebe2;
 	}
 }
 
@@ -100,17 +118,21 @@
 	-webkit-font-smoothing: auto;
 	-moz-osx-font-smoothing: auto;
 	font-weight: 400;
-	--color-bg: #fafafa;
-	--color-surface: #ffffff;
-	--color-border: #e2e2e2;
-	--color-border-strong: #868686;
-	--color-text: #121212;
-	--color-text-muted: #6b6b6b;
-	--color-accent: #2544b0;
+	--color-bg: #f5f4ef;
+	--color-surface: #fcfbf8;
+	--color-border: #dedbd2;
+	--color-border-strong: #85816f;
+	--color-text: #16181d;
+	--color-text-muted: #57544c;
+	--color-accent: #1e3fd0;
+	--color-mark: rgb(255 214 10 / 0.55);
+	--color-success: #1a7f37;
+	--color-marker-solid: #e0b400;
+	--color-grid: rgb(22 24 29 / 0.06);
 	--color-error: #dc2626;
-	--color-tint-1: #fbfbfb;
-	--color-tint-2: #f8f8f8;
-	--color-tint-3: #f6f6f6;
+	--color-tint-1: #f2f1ea;
+	--color-tint-2: #efeee6;
+	--color-tint-3: #ecebe2;
 }
 
 /* Register the tokens above as Tailwind v4 utilities (CSS-first config — no tailwind.config.js).
@@ -124,6 +146,10 @@
 	--color-text: var(--color-text);
 	--color-text-muted: var(--color-text-muted);
 	--color-accent: var(--color-accent);
+	--color-mark: var(--color-mark);
+	--color-success: var(--color-success);
+	--color-marker-solid: var(--color-marker-solid);
+	--color-grid: var(--color-grid);
 	--color-error: var(--color-error);
 	--color-tint-1: var(--color-tint-1);
 	--color-tint-2: var(--color-tint-2);
@@ -143,6 +169,9 @@
 	--text-body--line-height: var(--text-body--line-height);
 	--text-small: var(--text-small);
 	--text-small--line-height: var(--text-small--line-height);
+
+	--radius-tile: var(--radius-tile);
+	--shadow-mock: var(--shadow-mock);
 
 	--ease-standard: var(--ease-standard);
 	--duration-fast: var(--duration-fast);

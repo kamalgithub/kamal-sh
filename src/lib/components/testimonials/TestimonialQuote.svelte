@@ -24,7 +24,7 @@
 	);
 </script>
 
-<p class="mt-2 pl-10 font-display text-body font-normal text-text">
+<p class="mt-2 pl-10 text-body font-normal text-text">
 	&ldquo;{displayText}&rdquo;
 </p>
 {#if isTruncatable}

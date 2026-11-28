@@ -1,31 +1,19 @@
 <script lang="ts">
-	import type { CareerTimelineEntry } from '$lib/utils/buildCareerTimeline';
+	import LiveIcon from '$lib/components/motion/LiveIcon.svelte';
 	import IconBriefcase from '$lib/components/icons/IconBriefcase.svelte';
-	import IconGraduationCap from '$lib/components/icons/IconGraduationCap.svelte';
-	import IconCheckCircle from '$lib/components/icons/IconCheckCircle.svelte';
+	import type { CareerTimelineEntry } from '$lib/utils/buildCareerTimeline';
 
 	let { entries }: { entries: CareerTimelineEntry[] } = $props();
-
-	const ICONS = {
-		experience: IconBriefcase,
-		education: IconGraduationCap,
-		certification: IconCheckCircle
-	} as const;
 </script>
 
-<ul class="flex flex-col divide-y divide-border border-t border-border">
+<ul class="flex flex-col gap-4">
 	{#each entries as entry (entry.kind + entry.label)}
-		{@const Icon = ICONS[entry.kind]}
-		<li class="flex items-start gap-3 py-3">
-			<span class="mt-0.5 shrink-0 text-text-muted">
-				<Icon size={16} />
-			</span>
-			<div
-				class="flex flex-1 flex-col gap-0.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
-			>
-				<p class="text-small text-text">{entry.label}</p>
-				<p class="shrink-0 text-small text-text-muted">{entry.year}</p>
-			</div>
+		<li class="live-host grid gap-1 sm:grid-cols-[10rem_minmax(0,1fr)] sm:gap-6">
+			<p class="flex items-center gap-2 font-mono text-small text-text-muted sm:pt-0.5">
+				<span class="text-accent"><LiveIcon><IconBriefcase size={16} /></LiveIcon></span>
+				{entry.year}
+			</p>
+			<p class="text-body text-text">{entry.label}</p>
 		</li>
 	{/each}
 </ul>

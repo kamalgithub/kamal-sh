@@ -33,7 +33,9 @@
 						</li>
 					{/each}
 				</ul>
-				<p class="mt-6 border-l-2 border-accent pl-4 text-body text-text-muted">
+				<p
+					class="mt-6 rounded-sm border border-border-strong bg-surface p-4 text-body text-text-muted"
+				>
 					{block.whatIdChangeNow}
 				</p>
 			</div>

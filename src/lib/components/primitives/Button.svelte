@@ -2,7 +2,7 @@
 	import type { Snippet } from 'svelte';
 
 	interface Props {
-		variant?: 'primary' | 'secondary';
+		variant?: 'primary' | 'secondary' | 'inverse';
 		href?: string;
 		type?: 'button' | 'submit';
 		disabled?: boolean;
@@ -20,7 +20,7 @@
 	}: Props = $props();
 
 	const base =
-		'inline-flex min-h-11 min-w-11 items-center justify-center rounded-sm px-6 text-small font-medium transition-[background-color,border-color,color,opacity] duration-(--duration-fast) ease-standard focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-accent disabled:pointer-events-none disabled:opacity-50';
+		'inline-flex min-h-12 min-w-11 items-center justify-center rounded-sm px-7 text-body font-medium transition-[background-color,border-color,color,opacity] duration-(--duration-fast) ease-standard focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-accent disabled:pointer-events-none disabled:opacity-50';
 
 	// Primary is a solid accent fill. Text uses --color-bg (not a fixed black/white) because
 	// that's the one token verified to contrast well against accent in *both* themes: dark
@@ -30,7 +30,9 @@
 	// color with no new token. See docs/design-tokens.md for the verified ratios.
 	const variants = {
 		primary: 'bg-accent text-bg hover:opacity-90',
-		secondary: 'border border-text text-text hover:bg-text hover:text-bg'
+		secondary: 'border border-text text-text hover:bg-text hover:text-bg',
+		// For sitting on an accent-filled panel, where the primary fill would vanish.
+		inverse: 'bg-bg text-text hover:opacity-90'
 	} as const;
 
 	const classes = $derived(`${base} ${variants[variant]}`);

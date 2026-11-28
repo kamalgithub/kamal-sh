@@ -37,6 +37,9 @@ export const bookingCopy: BookingCopy = {
 	conflictError: 'That time was just booked — pick another.',
 	notConfiguredError: 'Booking is not configured yet — try the direct link below instead.',
 	verificationFailedError: 'Verification failed — please try again.',
+	directBookingNote:
+		'Pick any open time straight from my calendar. You will get a confirmation by email.',
+	directBookingLabel: 'Book on Cal.com',
 	bookingFailedError:
 		"Couldn't complete the booking — please try again or use the direct link below."
 };

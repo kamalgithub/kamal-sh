@@ -8,6 +8,7 @@
 	import SeoHead from '$lib/components/seo/SeoHead.svelte';
 	import Card from '$lib/components/primitives/Card.svelte';
 	import ContactForm from '$lib/components/contact/ContactForm.svelte';
+	import DirectBooking from '$lib/components/booking/DirectBooking.svelte';
 	import BookingFlow from '$lib/components/booking/BookingFlow.svelte';
 	import IconMail from '$lib/components/icons/IconMail.svelte';
 	import type { PageProps } from './$types';
@@ -32,7 +33,9 @@
 </Section>
 <Section>
 	<Container>
-		<div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+		<div
+			class="grid grid-cols-1 gap-3 md:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] md:items-start md:gap-4"
+		>
 			<Card>
 				<ContactForm
 					form={form ?? undefined}
@@ -41,12 +44,16 @@
 				/>
 			</Card>
 			<Card>
-				<BookingFlow
-					copy={bookingCopy}
-					bookingUrl={profile.links.booking}
-					turnstileSiteKey={data.turnstileSiteKey}
-					form={form ?? undefined}
-				/>
+				{#if data.bookingEnabled}
+					<BookingFlow
+						copy={bookingCopy}
+						bookingUrl={profile.links.booking}
+						turnstileSiteKey={data.turnstileSiteKey}
+						form={form ?? undefined}
+					/>
+				{:else}
+					<DirectBooking copy={bookingCopy} url="{profile.links.booking}/meet" />
+				{/if}
 			</Card>
 		</div>
 	</Container>

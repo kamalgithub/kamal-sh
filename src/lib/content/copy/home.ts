@@ -3,8 +3,14 @@ import type { HomeCopy } from './home.types';
 export const homeCopy: HomeCopy = {
 	heroCtaPrimaryLabel: "Let's talk",
 	heroCtaSecondaryLabel: 'See my work',
-	buildingHeading: "What I'm building",
-	buildingLinkLabel: 'Learn more',
 	testimonialsHeading: 'What people say',
-	testimonialsViewAllLabel: 'View all testimonials'
+	testimonialsViewAllLabel: 'Read all testimonials',
+	recommendedLabel: 'Recommended',
+	pipelineLinkLabel: 'Read the case study',
+	checksWindowTitleTemplate: '{count} certifications',
+	checksMoreTemplate: '{count} more',
+	terminalWindowTitle: 'Terminal',
+	portraitChannelLabel: 'CH 2',
+	channelsLabel: 'Products',
+	channelOpenTemplate: 'Open {name}'
 };

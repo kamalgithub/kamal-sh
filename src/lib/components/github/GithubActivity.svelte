@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { GithubActivityItem } from '$lib/utils/parseGithubEvents';
+	import Card from '$lib/components/primitives/Card.svelte';
 	import IconActivity from '$lib/components/icons/IconActivity.svelte';
 	import IconGitCommit from '$lib/components/icons/IconGitCommit.svelte';
 	import IconGitBranch from '$lib/components/icons/IconGitBranch.svelte';
@@ -30,15 +31,15 @@
 </script>
 
 {#if items.length > 0}
-	<div>
+	<Card>
 		<h2 class="mb-6 flex items-center gap-2 font-display text-h2 font-medium text-text">
 			<IconActivity size={22} />
 			{heading}
 		</h2>
-		<ul class="flex flex-col divide-y divide-border border-t border-border">
+		<ul class="flex flex-col gap-4">
 			{#each items as item (item.id)}
 				{@const Icon = ICONS[item.icon]}
-				<li class="py-4">
+				<li>
 					<!-- eslint-disable svelte/no-navigation-without-resolve -- external URL, not an internal route -->
 					<a href={item.url} target="_blank" rel="noopener" class="group flex items-start gap-3">
 						<span class="mt-0.5 shrink-0 text-text-muted">
@@ -55,5 +56,5 @@
 				</li>
 			{/each}
 		</ul>
-	</div>
+	</Card>
 {/if}

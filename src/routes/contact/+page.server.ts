@@ -1,3 +1,4 @@
+import { dev } from '$app/environment';
 import { fail } from '@sveltejs/kit';
 import { sendContactEmail } from '$lib/server/mailjet';
 import { verifyTurnstileToken } from '$lib/server/turnstile';
@@ -36,7 +37,14 @@ const BOOKING_RATE_LIMIT_MAX = 2;
 const BOOKING_RATE_LIMIT_WINDOW_SECONDS = 4 * 60 * 60;
 
 export const load: PageServerLoad = ({ platform }) => {
-	return { turnstileSiteKey: platform?.env?.TURNSTILE_SITE_KEY ?? '' };
+	return {
+		turnstileSiteKey: platform?.env?.TURNSTILE_SITE_KEY ?? '',
+		// Without the Cal.com API key the on-site wizard can only fail at the last step, so the
+		// page offers the direct Cal.com link up front instead of letting a visitor fill it in first.
+		// In dev the wizard always shows so the UI can be built and checked without the real secret; the
+		// final submit then reports "not configured". In production it needs CAL_API_KEY.
+		bookingEnabled: dev || Boolean(platform?.env?.CAL_API_KEY)
+	};
 };
 
 export const actions: Actions = {

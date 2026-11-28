@@ -1,4 +1,6 @@
 <script lang="ts">
+	import LiveIcon from '$lib/components/motion/LiveIcon.svelte';
+	import IconActivity from '$lib/components/icons/IconActivity.svelte';
 	import type { Postmortem } from '$lib/content/postmortems.types';
 	import type { PostmortemsCopy } from '$lib/content/copy/postmortems.types';
 	import { formatDate } from '$lib/utils/formatDate';
@@ -11,8 +13,11 @@
 {:else}
 	<ul class="flex flex-col divide-y divide-border border-t border-border">
 		{#each postmortems as postmortem (postmortem.slug)}
-			<li class="py-8">
-				<h2 class="font-display text-h2 font-medium text-text">{postmortem.title}</h2>
+			<li class="live-host py-8">
+				<h2 class="flex items-center gap-3 font-display text-h2 font-medium text-text">
+					<span class="text-accent"><LiveIcon><IconActivity size={26} /></LiveIcon></span>
+					{postmortem.title}
+				</h2>
 				<p class="mt-1 text-small text-text-muted">{formatDate(postmortem.date)}</p>
 				<p class="mt-4 text-body text-text-muted">{postmortem.summary}</p>
 				<dl class="mt-6 flex flex-col gap-4">

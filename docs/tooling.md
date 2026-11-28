@@ -73,6 +73,10 @@
 - Until it's set, the booking form's `?/book` action fails closed with the same "not configured yet" pattern as Mailjet/Turnstile — see `src/routes/contact/+page.server.ts` and `src/lib/server/calBooking.ts`.
 - Unlike Mailjet/Turnstile, this key was never entered by Claude directly, even when the user pasted the raw value into chat — API keys/secrets are never something an agent should type into a file or command on the user's behalf, regardless of who supplies the value or how directly they ask. The user sets this one themselves, the same way as every other secret in this project.
 
+## Motion components (GSAP, decided 2026-11-28)
+
+Interactive/animated components are adapted from [Motion Core](https://github.com/Motion-Core/motion-core) (MIT, Svelte-native, copy-paste — not installed as a package) into `src/lib/components/motion/`. They need **GSAP**, which is the one animation library this site uses; don't add a second (no motion-sv, no Framer-style port). Adapt each copied component: no `clsx`/`tailwind-merge`, skip under `prefers-reduced-motion`, keep text in the prerendered HTML so no-JS/crawlers see the final state, and drop any hover scale/position-shift effect (CLAUDE.md rule 2 — so Motion Core's split-hover, magnetic, macos-dock and card-3d are off the table). The WebGL components (three.js) are out of scope.
+
 ## Adding a dependency — checklist
 
 Before running `bun add`:

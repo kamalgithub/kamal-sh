@@ -4,7 +4,8 @@
 
 	let { image, label }: { image?: ContentImage; label: string } = $props();
 
-	const IMG_CLASS = 'aspect-square w-16 shrink-0 rounded-sm border border-border object-cover';
+	const IMG_CLASS =
+		'aspect-video w-full rounded-sm border border-border object-cover transition-theme group-hover:border-accent';
 </script>
 
 {#if image}
@@ -16,7 +17,7 @@
 	{/if}
 {:else}
 	<div
-		class="flex aspect-square w-16 shrink-0 items-center justify-center rounded-sm border border-dashed border-border bg-surface text-text-muted"
+		class="flex aspect-video w-full items-center justify-center rounded-sm border border-dashed border-border bg-surface text-text-muted"
 		role="img"
 		aria-label={label}
 	>
