@@ -1,5 +1,19 @@
 [
 	{
+		"title": "The Kubernetes 1.37 cgroup v2 Re-Architecture That Silently Alters Node Memory Management",
+		"link": "https://blog.aicademy.ac/kubernetes-1-37-cgroup-v2-memory-management",
+		"pubDate": "2026-11-28T14:26:44.000Z",
+		"slug": "kubernetes-1-37-cgroup-v2-memory-management",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/kubernetes-1-37-cgroup-v2-memory-management.webp"
+	},
+	{
+		"title": "5 Kubernetes 1.37 PersistentVolume Claim Myths Costing You Storage IOPS",
+		"link": "https://blog.aicademy.ac/kubernetes-1-37-pvc-storage-iops-myths",
+		"pubDate": "2026-11-28T14:18:46.000Z",
+		"slug": "kubernetes-1-37-pvc-storage-iops-myths",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/kubernetes-1-37-pvc-storage-iops-myths.webp"
+	},
+	{
 		"title": "Shave 4 Minutes Off Your CI/CD Build Time With One Go Cache Flag",
 		"link": "https://blog.aicademy.ac/optimize-go-cache-github-actions-build-time",
 		"pubDate": "2026-11-12T13:56:54.000Z",
@@ -40,19 +54,5 @@
 		"pubDate": "2026-11-07T11:50:41.000Z",
 		"slug": "linux-7-3-scheduler-patches-container-density",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/linux-7-3-scheduler-patches-container-density.webp"
-	},
-	{
-		"title": "Eliminate 100% of Stale Vulnerability Reports With AWS Continuum",
-		"link": "https://blog.aicademy.ac/eliminate-stale-vulnerabilities-aws-continuum",
-		"pubDate": "2026-11-06T13:04:57.000Z",
-		"slug": "eliminate-stale-vulnerabilities-aws-continuum",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/eliminate-stale-vulnerabilities-aws-continuum.webp"
-	},
-	{
-		"title": "The `azd deploy --preview` Flag That Intercepts AKS Deployment Failures Before They Happen",
-		"link": "https://blog.aicademy.ac/azd-deploy-preview-flag-aks-safety",
-		"pubDate": "2026-11-05T13:21:30.000Z",
-		"slug": "azd-deploy-preview-flag-aks-safety",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/azd-deploy-preview-flag-aks-safety.webp"
 	}
 ]
