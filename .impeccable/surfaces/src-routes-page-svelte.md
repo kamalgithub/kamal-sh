@@ -1,7 +1,7 @@
 ---
 version: 1
-slug: "src-routes-page-svelte"
-primary_target: "src/routes/+page.svelte"
+slug: 'src-routes-page-svelte'
+primary_target: 'src/routes/+page.svelte'
 related_targets: []
 ---
 
@@ -19,4 +19,5 @@ FORM: Oscilloscope Bench (catalog challenger, chosen by the user), seed:c062e325
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 
 ## Signature interaction
+
 Pointer spotlight: the grid under the pointer lights phosphor green; idle, it drifts on a slow figure-eight. Motion grammar: spotlight easing, scan band, headline word reveal, readout count-up; reduced motion freezes the spotlight and hides the scan.

@@ -80,6 +80,7 @@ The page is an instrument screen: near-black glass and a live graticule that lig
 Colour is strict: the screen is neutral graphite and white light, and amber is the only colour, carried by readouts, the primary action and icons. Headings are condensed instrument caps; numbers are tabular mono; the portrait and the channel preview are etched bezels, everything else is ruled rows.
 
 **Key Characteristics:**
+
 - One visible graticule (10 columns by 8 rows) governs the hero screen, with a pointer-following cool white spotlight over it.
 - Cool white is the light on the grid (spotlight and scan band); amber is the only colour and marks readouts, icons and the one active thing at a time.
 - Icons are live: drawn in on scroll, redrawn on hover, focus or tap.
@@ -92,9 +93,11 @@ Colour is strict: the screen is neutral graphite and white light, and amber is t
 A neutral graphite screen with warm off-white text and a single amber accent. There is no second colour.
 
 ### Primary
+
 - **Amber Readout** (#ffb43a): primary button fill, featured stat values, ledger readings, active channel row, the portrait channel tag, the `$` of install commands, the closing CTA band, link text, icons, focus rings.
 
 ### Neutral
+
 - **Screen Black** (#08090b): page and hero background; text on amber fills.
 - **Panel Graphite** (#0f1115): surface.
 - **Tints** (#0a0b0e, #0b0d10, #0d0f13): faint band and screen fills; tint-2 is the channel preview panel and the reviews band.
@@ -106,6 +109,7 @@ A neutral graphite screen with warm off-white text and a single amber accent. Th
 - **Light White** (rgb(225 232 245), cool white): the lit grid under the spotlight (34% alpha lines) and the scan band (5% alpha). Defined in ScopeField.svelte, not a site token. The success token maps to amber.
 
 ### Named Rules
+
 **The One Colour Rule.** Amber (#ffb43a) is the only colour on the screen. Everything else is graphite, grey or white light. Never introduce a second hue, including for success states.
 **The One Amber Rule.** Amber marks the thing that is active or actionable (primary action, featured readout, selected channel, icons). If everything is amber, nothing is.
 
@@ -118,6 +122,7 @@ A neutral graphite screen with warm off-white text and a single amber accent. Th
 **Character:** Condensed, upright caps against plain humanist body text, with mono numerals that read as instrument output.
 
 ### Hierarchy
+
 - **Display** (600, clamp(2.75rem, 8vw, 5.25rem), 0.95, uppercase, -0.025em): the hero headline only.
 - **Headline** (600, clamp(1.625rem, 3vw, 2.375rem), 1.15, uppercase): channel names, ledger and section titles. The closing CTA uses the h1 size (clamp(2rem, 4vw, 3.25rem)) in 600 uppercase.
 - **Readout** (mono 500, clamp(2rem, 4vw, 3.25rem), tabular-nums): stat values; ledger readings use the smaller h2 size in the same mono.
@@ -125,6 +130,7 @@ A neutral graphite screen with warm off-white text and a single amber accent. Th
 - **Label** (600, clamp(0.875rem, 1vw, 0.9375rem), +0.08em, uppercase; the `instrument` utility): short labels only (stat labels, channel numbers, ledger list titles, portrait channel tag).
 
 ### Named Rules
+
 **The Short Caps Rule.** Condensed uppercase is for headings and labels of a few words, never running text.
 
 ## Layout
@@ -138,6 +144,7 @@ Each band owns its vertical spacing (48px, 64px from md); there is no shared hai
 Flat. Depth is the double-line bezel on the two panels and tonal steps between screen black and the tints, not shadows. The resting graticule fades out downward with a mask so the screen dissolves into the page.
 
 ### Named Rules
+
 **The Bezel Rule.** The portrait and the channel preview are the only panels. A panel is edged by a 1px bezel-line border plus a recessed inset (3px of screen black, then a 1px etched line). No drop shadows on scope panels.
 
 ## Shapes
@@ -147,6 +154,7 @@ Small, near-square corners: 0.25rem (`rounded-sm`) on bezels, buttons and the po
 ## Components
 
 ### Buttons
+
 - **Shape:** 0.25rem radius, 48px min height, 28px horizontal padding.
 - **Primary:** amber fill, screen-black text.
 - **Secondary:** 1px trace-white border and text; inverts to a white fill on hover.
@@ -154,26 +162,33 @@ Small, near-square corners: 0.25rem (`rounded-sm`) on bezels, buttons and the po
 - **Hover / Focus:** color and opacity only (primary drops to 90% opacity); 2px accent ring on focus-visible. Nothing moves or scales.
 
 ### Scope field (signature)
+
 A decorative, aria-hidden layer behind the whole hero. The graticule is drawn a second time in cool white at 34% alpha and revealed only through a 300px radial mask that follows the pointer (eased at 0.07 per frame). After 2.5s without a pointer it drifts on a slow figure-eight so touch screens get it too. A 9rem scan band (5% cool white) sweeps down every 11s. It pauses off-screen, and with reduced motion the spotlight is static and the scan is hidden.
 
 ### Readouts
+
 Condensed caps label over a mono tabular value, under a bezel-line top rule, each label led by an amber live icon; featured values are amber. Values count up once on scroll and always land on the real figure.
 
 ### Capture ledger
+
 The AKS migration as a ruled ledger: each measured job is a row under a bezel-line top rule (closed by a bottom rule on the last), a grey live check icon and label in readout grey at left and an amber mono reading at right. Beneath it, two ruled lists with caps titles: certifications (grey live check marks, five shown plus a mono "more" row) and install commands (amber `$` then mono command); both list titles carry an amber live icon, rows separated by etched lines. No cards, windows or panels.
 
 ### Channels
+
 A bezeled preview (tint-2, 12-16px padding, image toned to 90% brightness and 50% saturation) beside a list of 56px-min rows: caps product name plus index number. Selected row is amber and shows its live icon, others readout grey. The preview cross-fades in 220ms; nothing under the pointer moves.
 
 ### Live icons
+
 Line icons wrapped by LiveIcon.svelte (CSS under `.live-icon` in scope.css). Each stroke is a 100-unit dash: hidden until scrolled into view, then drawn in over 640ms. Hover, keyboard focus or tap on the owning row, link or button redraws it (520ms) and turns it trace white. Nothing scales or moves. On touch only the press redraws. Icons on filled buttons use `live-keep` and keep the button text colour. Used on stats, ledger rows, certifications, list titles, the active channel, the quote, and buttons. Reduced motion shows them drawn.
 
 ### Reviews
+
 One recommendation on a tint-2 band in large display type (not caps), an amber live quote icon above it, attribution with avatar and an amber link. No eyebrow label.
 
 ## Do's and Don'ts
 
 ### Do:
+
 - **Do** scope the world with the `.scope` class and override tokens there; let shared components recolour from tokens.
 - **Do** use the `graticule`, `bezel` and `instrument` utilities from `src/lib/styles/scope.css` rather than re-deriving them.
 - **Do** keep amber as the only colour and cool white for the light on the grid.
@@ -184,6 +199,7 @@ One recommendation on a tint-2 band in large display type (not caps), an amber l
 - **Do** keep the portrait grayscale so amber stays the only colour.
 
 ### Don't:
+
 - **Don't** use these tokens outside `.scope`; other routes keep the site tokens.
 - **Don't** set running text or long headings in condensed caps.
 - **Don't** add drop shadows, bento tiles, cards or mock windows; use ruled rows, and the bezel only for the portrait and preview.
