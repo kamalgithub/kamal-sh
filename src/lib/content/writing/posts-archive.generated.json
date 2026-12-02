@@ -1,5 +1,26 @@
 [
 	{
+		"title": "Why 1.6 Tbps Networking on Nitro v7 Won't Fix Your Latency Spikes",
+		"link": "https://blog.aicademy.ac/why-16tbps-nitro-v7-wont-fix-latency-spikes",
+		"pubDate": "2026-12-02T00:04:12.000Z",
+		"slug": "why-16tbps-nitro-v7-wont-fix-latency-spikes",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/why-16tbps-nitro-v7-wont-fix-latency-spikes.webp"
+	},
+	{
+		"title": "Recover Your Stateful Workloads in 10 Minutes After a Kubernetes 1.37 Bind Mount Failure",
+		"link": "https://blog.aicademy.ac/recover-kubernetes-1-37-bind-mount-failure",
+		"pubDate": "2026-11-30T17:13:18.000Z",
+		"slug": "recover-kubernetes-1-37-bind-mount-failure",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/recover-kubernetes-1-37-bind-mount-failure.webp"
+	},
+	{
+		"title": "Why Your Unused PersistentVolumes Are Probably Orphaned in 1.37 (And How to Audit Them)",
+		"link": "https://blog.aicademy.ac/audit-kubernetes-1-37-orphaned-pvc",
+		"pubDate": "2026-11-29T14:26:59.000Z",
+		"slug": "audit-kubernetes-1-37-orphaned-pvc",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-kubernetes-1-37-orphaned-pvc.webp"
+	},
+	{
 		"title": "The Kubernetes 1.37 cgroup v2 Re-Architecture That Silently Alters Node Memory Management",
 		"link": "https://blog.aicademy.ac/kubernetes-1-37-cgroup-v2-memory-management",
 		"pubDate": "2026-11-28T14:26:44.000Z",
