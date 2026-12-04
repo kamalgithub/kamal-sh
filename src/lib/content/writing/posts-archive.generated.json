@@ -1,5 +1,19 @@
 [
 	{
+		"title": "The OpenTofu 1.9 `-exclude` Flag That Silently Leaves Residual Resources",
+		"link": "https://blog.aicademy.ac/opentofu-19-exclude-flag-residual-resources",
+		"pubDate": "2026-12-04T06:09:37.000Z",
+		"slug": "opentofu-19-exclude-flag-residual-resources",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/opentofu-19-exclude-flag-residual-resources.webp"
+	},
+	{
+		"title": "Cut 80% of Multi-Region Provider Boilerplate With OpenTofu 1.9",
+		"link": "https://blog.aicademy.ac/cut-multi-region-boilerplate-opentofu-19",
+		"pubDate": "2026-12-03T05:21:32.000Z",
+		"slug": "cut-multi-region-boilerplate-opentofu-19",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/cut-multi-region-boilerplate-opentofu-19.webp"
+	},
+	{
 		"title": "Why 1.6 Tbps Networking on Nitro v7 Won't Fix Your Latency Spikes",
 		"link": "https://blog.aicademy.ac/why-16tbps-nitro-v7-wont-fix-latency-spikes",
 		"pubDate": "2026-12-02T00:04:12.000Z",
