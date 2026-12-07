@@ -1,5 +1,26 @@
 [
 	{
+		"title": "One Docker Command That Spawns Lightweight Kubernetes 1.37 Clusters via VMM",
+		"link": "https://blog.aicademy.ac/one-docker-command-spawns-k8s-137-vmm",
+		"pubDate": "2026-12-07T17:20:13.000Z",
+		"slug": "one-docker-command-spawns-k8s-137-vmm",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/one-docker-command-spawns-k8s-137-vmm.webp"
+	},
+	{
+		"title": "How an OpenTofu Dynamic Provider Loop Dropped Our Production DNS",
+		"link": "https://blog.aicademy.ac/opentofu-dynamic-provider-loop-dns-outage",
+		"pubDate": "2026-12-06T14:39:41.000Z",
+		"slug": "opentofu-dynamic-provider-loop-dns-outage",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/opentofu-dynamic-provider-loop-dns-outage.webp"
+	},
+	{
+		"title": "Why Your OpenTofu 1.9 Provider Blocks Allow Undefined Modules",
+		"link": "https://blog.aicademy.ac/audit-opentofu-19-undefined-provider-blocks",
+		"pubDate": "2026-12-05T14:35:34.000Z",
+		"slug": "audit-opentofu-19-undefined-provider-blocks",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-opentofu-19-undefined-provider-blocks.webp"
+	},
+	{
 		"title": "The OpenTofu 1.9 `-exclude` Flag That Silently Leaves Residual Resources",
 		"link": "https://blog.aicademy.ac/opentofu-19-exclude-flag-residual-resources",
 		"pubDate": "2026-12-04T06:09:37.000Z",
@@ -33,26 +54,5 @@
 		"pubDate": "2026-11-29T14:26:59.000Z",
 		"slug": "audit-kubernetes-1-37-orphaned-pvc",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-kubernetes-1-37-orphaned-pvc.webp"
-	},
-	{
-		"title": "The Kubernetes 1.37 cgroup v2 Re-Architecture That Silently Alters Node Memory Management",
-		"link": "https://blog.aicademy.ac/kubernetes-1-37-cgroup-v2-memory-management",
-		"pubDate": "2026-11-28T14:26:44.000Z",
-		"slug": "kubernetes-1-37-cgroup-v2-memory-management",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/kubernetes-1-37-cgroup-v2-memory-management.webp"
-	},
-	{
-		"title": "5 Kubernetes 1.37 PersistentVolume Claim Myths Costing You Storage IOPS",
-		"link": "https://blog.aicademy.ac/kubernetes-1-37-pvc-storage-iops-myths",
-		"pubDate": "2026-11-28T14:18:46.000Z",
-		"slug": "kubernetes-1-37-pvc-storage-iops-myths",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/kubernetes-1-37-pvc-storage-iops-myths.webp"
-	},
-	{
-		"title": "Shave 4 Minutes Off Your CI/CD Build Time With One Go Cache Flag",
-		"link": "https://blog.aicademy.ac/optimize-go-cache-github-actions-build-time",
-		"pubDate": "2026-11-12T13:56:54.000Z",
-		"slug": "optimize-go-cache-github-actions-build-time",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/optimize-go-cache-github-actions-build-time.webp"
 	}
 ]
