@@ -1,5 +1,19 @@
 [
 	{
+		"title": "5 Kubernetes ServiceAccount Bindings That Grant Invisible Admin Escalation",
+		"link": "https://blog.aicademy.ac/5-k8s-serviceaccount-bindings-admin-escalation",
+		"pubDate": "2026-12-09T19:12:05.000Z",
+		"slug": "5-k8s-serviceaccount-bindings-admin-escalation",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/5-k8s-serviceaccount-bindings-admin-escalation.webp"
+	},
+	{
+		"title": "The eBPF Socket Filter Parameter That Silently Truncates Ring Buffers",
+		"link": "https://blog.aicademy.ac/ebpf-socket-filter-truncates-ring-buffers",
+		"pubDate": "2026-12-08T16:58:20.000Z",
+		"slug": "ebpf-socket-filter-truncates-ring-buffers",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/ebpf-socket-filter-truncates-ring-buffers.webp"
+	},
+	{
 		"title": "One Docker Command That Spawns Lightweight Kubernetes 1.37 Clusters via VMM",
 		"link": "https://blog.aicademy.ac/one-docker-command-spawns-k8s-137-vmm",
 		"pubDate": "2026-12-07T17:20:13.000Z",

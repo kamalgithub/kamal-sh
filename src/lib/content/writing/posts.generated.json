@@ -1,5 +1,19 @@
 [
 	{
+		"title": "5 Kubernetes ServiceAccount Bindings That Grant Invisible Admin Escalation",
+		"link": "https://blog.aicademy.ac/5-k8s-serviceaccount-bindings-admin-escalation",
+		"pubDate": "2026-12-09T19:12:05.000Z",
+		"slug": "5-k8s-serviceaccount-bindings-admin-escalation",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/5-k8s-serviceaccount-bindings-admin-escalation.webp"
+	},
+	{
+		"title": "The eBPF Socket Filter Parameter That Silently Truncates Ring Buffers",
+		"link": "https://blog.aicademy.ac/ebpf-socket-filter-truncates-ring-buffers",
+		"pubDate": "2026-12-08T16:58:20.000Z",
+		"slug": "ebpf-socket-filter-truncates-ring-buffers",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/ebpf-socket-filter-truncates-ring-buffers.webp"
+	},
+	{
 		"title": "One Docker Command That Spawns Lightweight Kubernetes 1.37 Clusters via VMM",
 		"link": "https://blog.aicademy.ac/one-docker-command-spawns-k8s-137-vmm",
 		"pubDate": "2026-12-07T17:20:13.000Z",
@@ -40,19 +54,5 @@
 		"pubDate": "2026-12-02T00:04:12.000Z",
 		"slug": "why-16tbps-nitro-v7-wont-fix-latency-spikes",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/why-16tbps-nitro-v7-wont-fix-latency-spikes.webp"
-	},
-	{
-		"title": "Recover Your Stateful Workloads in 10 Minutes After a Kubernetes 1.37 Bind Mount Failure",
-		"link": "https://blog.aicademy.ac/recover-kubernetes-1-37-bind-mount-failure",
-		"pubDate": "2026-11-30T17:13:18.000Z",
-		"slug": "recover-kubernetes-1-37-bind-mount-failure",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/recover-kubernetes-1-37-bind-mount-failure.webp"
-	},
-	{
-		"title": "Why Your Unused PersistentVolumes Are Probably Orphaned in 1.37 (And How to Audit Them)",
-		"link": "https://blog.aicademy.ac/audit-kubernetes-1-37-orphaned-pvc",
-		"pubDate": "2026-11-29T14:26:59.000Z",
-		"slug": "audit-kubernetes-1-37-orphaned-pvc",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-kubernetes-1-37-orphaned-pvc.webp"
 	}
 ]
