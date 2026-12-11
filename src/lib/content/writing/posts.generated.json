@@ -1,5 +1,19 @@
 [
 	{
+		"title": "The ENA Express Setting That Silently Drops UDP Packets at 1 Tbps",
+		"link": "https://blog.aicademy.ac/ena-express-setting-drops-udp-packets-1tbps",
+		"pubDate": "2026-12-11T22:12:18.000Z",
+		"slug": "ena-express-setting-drops-udp-packets-1tbps",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/ena-express-setting-drops-udp-packets-1tbps.webp"
+	},
+	{
+		"title": "How AWS Nitro v7 Delivers 10x Higher ML Inference Capacity",
+		"link": "https://blog.aicademy.ac/how-aws-nitro-v7-delivers-10x-ml-capacity",
+		"pubDate": "2026-12-10T21:06:13.000Z",
+		"slug": "how-aws-nitro-v7-delivers-10x-ml-capacity",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/how-aws-nitro-v7-delivers-10x-ml-capacity.webp"
+	},
+	{
 		"title": "5 Kubernetes ServiceAccount Bindings That Grant Invisible Admin Escalation",
 		"link": "https://blog.aicademy.ac/5-k8s-serviceaccount-bindings-admin-escalation",
 		"pubDate": "2026-12-09T19:12:05.000Z",
@@ -40,19 +54,5 @@
 		"pubDate": "2026-12-04T06:09:37.000Z",
 		"slug": "opentofu-19-exclude-flag-residual-resources",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/opentofu-19-exclude-flag-residual-resources.webp"
-	},
-	{
-		"title": "Cut 80% of Multi-Region Provider Boilerplate With OpenTofu 1.9",
-		"link": "https://blog.aicademy.ac/cut-multi-region-boilerplate-opentofu-19",
-		"pubDate": "2026-12-03T05:21:32.000Z",
-		"slug": "cut-multi-region-boilerplate-opentofu-19",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/cut-multi-region-boilerplate-opentofu-19.webp"
-	},
-	{
-		"title": "Why 1.6 Tbps Networking on Nitro v7 Won't Fix Your Latency Spikes",
-		"link": "https://blog.aicademy.ac/why-16tbps-nitro-v7-wont-fix-latency-spikes",
-		"pubDate": "2026-12-02T00:04:12.000Z",
-		"slug": "why-16tbps-nitro-v7-wont-fix-latency-spikes",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/why-16tbps-nitro-v7-wont-fix-latency-spikes.webp"
 	}
 ]

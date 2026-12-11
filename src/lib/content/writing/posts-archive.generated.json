@@ -1,5 +1,19 @@
 [
 	{
+		"title": "The ENA Express Setting That Silently Drops UDP Packets at 1 Tbps",
+		"link": "https://blog.aicademy.ac/ena-express-setting-drops-udp-packets-1tbps",
+		"pubDate": "2026-12-11T22:12:18.000Z",
+		"slug": "ena-express-setting-drops-udp-packets-1tbps",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/ena-express-setting-drops-udp-packets-1tbps.webp"
+	},
+	{
+		"title": "How AWS Nitro v7 Delivers 10x Higher ML Inference Capacity",
+		"link": "https://blog.aicademy.ac/how-aws-nitro-v7-delivers-10x-ml-capacity",
+		"pubDate": "2026-12-10T21:06:13.000Z",
+		"slug": "how-aws-nitro-v7-delivers-10x-ml-capacity",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/how-aws-nitro-v7-delivers-10x-ml-capacity.webp"
+	},
+	{
 		"title": "5 Kubernetes ServiceAccount Bindings That Grant Invisible Admin Escalation",
 		"link": "https://blog.aicademy.ac/5-k8s-serviceaccount-bindings-admin-escalation",
 		"pubDate": "2026-12-09T19:12:05.000Z",
