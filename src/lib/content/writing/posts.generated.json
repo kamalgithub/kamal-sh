@@ -1,5 +1,12 @@
 [
 	{
+		"title": "Why Your SR-IOV Configuration Is Bottlenecking Nitro v7 (And How to Fix It)",
+		"link": "https://blog.aicademy.ac/audit-sr-iov-configuration-bottlenecking-nitro-v7",
+		"pubDate": "2026-12-16T01:25:44.000Z",
+		"slug": "audit-sr-iov-configuration-bottlenecking-nitro-v7",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-sr-iov-configuration-bottlenecking-nitro-v7.webp"
+	},
+	{
 		"title": "The ENA Express Setting That Silently Drops UDP Packets at 1 Tbps",
 		"link": "https://blog.aicademy.ac/ena-express-setting-drops-udp-packets-1tbps",
 		"pubDate": "2026-12-11T22:12:18.000Z",
@@ -47,12 +54,5 @@
 		"pubDate": "2026-12-05T14:35:34.000Z",
 		"slug": "audit-opentofu-19-undefined-provider-blocks",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-opentofu-19-undefined-provider-blocks.webp"
-	},
-	{
-		"title": "The OpenTofu 1.9 `-exclude` Flag That Silently Leaves Residual Resources",
-		"link": "https://blog.aicademy.ac/opentofu-19-exclude-flag-residual-resources",
-		"pubDate": "2026-12-04T06:09:37.000Z",
-		"slug": "opentofu-19-exclude-flag-residual-resources",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/opentofu-19-exclude-flag-residual-resources.webp"
 	}
 ]

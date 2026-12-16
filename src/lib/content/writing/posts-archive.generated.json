@@ -1,5 +1,12 @@
 [
 	{
+		"title": "Why Your SR-IOV Configuration Is Bottlenecking Nitro v7 (And How to Fix It)",
+		"link": "https://blog.aicademy.ac/audit-sr-iov-configuration-bottlenecking-nitro-v7",
+		"pubDate": "2026-12-16T01:25:44.000Z",
+		"slug": "audit-sr-iov-configuration-bottlenecking-nitro-v7",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-sr-iov-configuration-bottlenecking-nitro-v7.webp"
+	},
+	{
 		"title": "The ENA Express Setting That Silently Drops UDP Packets at 1 Tbps",
 		"link": "https://blog.aicademy.ac/ena-express-setting-drops-udp-packets-1tbps",
 		"pubDate": "2026-12-11T22:12:18.000Z",
