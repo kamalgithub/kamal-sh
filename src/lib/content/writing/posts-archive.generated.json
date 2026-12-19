@@ -1,5 +1,12 @@
 [
 	{
+		"title": "How an Unpinned Network Interrupt Tanked Our Distributed Training Cluster",
+		"link": "https://blog.aicademy.ac/unpinned-network-interrupt-tanked-ml-cluster",
+		"pubDate": "2026-12-17T11:54:26.000Z",
+		"slug": "unpinned-network-interrupt-tanked-ml-cluster",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/unpinned-network-interrupt-tanked-ml-cluster.webp"
+	},
+	{
 		"title": "Why Your SR-IOV Configuration Is Bottlenecking Nitro v7 (And How to Fix It)",
 		"link": "https://blog.aicademy.ac/audit-sr-iov-configuration-bottlenecking-nitro-v7",
 		"pubDate": "2026-12-16T01:25:44.000Z",
