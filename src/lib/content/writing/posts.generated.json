@@ -1,5 +1,26 @@
 [
 	{
+		"title": "Why Your Internal Developer Portal Vending Machine Creates Governance Drift",
+		"link": "https://blog.aicademy.ac/why-idp-vending-machine-creates-governance-drift",
+		"pubDate": "2026-12-21T13:23:07.000Z",
+		"slug": "why-idp-vending-machine-creates-governance-drift",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/why-idp-vending-machine-creates-governance-drift.webp"
+	},
+	{
+		"title": "Debugging Jupyter Notebooks via Terminal: Antigravity CLI vs Classic SSH",
+		"link": "https://blog.aicademy.ac/antigravity-cli-vs-ssh-jupyter-debugging",
+		"pubDate": "2026-12-20T11:00:20.000Z",
+		"slug": "antigravity-cli-vs-ssh-jupyter-debugging",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/antigravity-cli-vs-ssh-jupyter-debugging.webp"
+	},
+	{
+		"title": "The sysctl Parameter That Halves Your Linux Network Stack Buffer Allocation",
+		"link": "https://blog.aicademy.ac/sysctl-parameter-halves-linux-network-buffer",
+		"pubDate": "2026-12-19T10:59:09.000Z",
+		"slug": "sysctl-parameter-halves-linux-network-buffer",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/sysctl-parameter-halves-linux-network-buffer.webp"
+	},
+	{
 		"title": "How an Unpinned Network Interrupt Tanked Our Distributed Training Cluster",
 		"link": "https://blog.aicademy.ac/unpinned-network-interrupt-tanked-ml-cluster",
 		"pubDate": "2026-12-17T11:54:26.000Z",
@@ -33,26 +54,5 @@
 		"pubDate": "2026-12-09T19:12:05.000Z",
 		"slug": "5-k8s-serviceaccount-bindings-admin-escalation",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/5-k8s-serviceaccount-bindings-admin-escalation.webp"
-	},
-	{
-		"title": "The eBPF Socket Filter Parameter That Silently Truncates Ring Buffers",
-		"link": "https://blog.aicademy.ac/ebpf-socket-filter-truncates-ring-buffers",
-		"pubDate": "2026-12-08T16:58:20.000Z",
-		"slug": "ebpf-socket-filter-truncates-ring-buffers",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/ebpf-socket-filter-truncates-ring-buffers.webp"
-	},
-	{
-		"title": "One Docker Command That Spawns Lightweight Kubernetes 1.37 Clusters via VMM",
-		"link": "https://blog.aicademy.ac/one-docker-command-spawns-k8s-137-vmm",
-		"pubDate": "2026-12-07T17:20:13.000Z",
-		"slug": "one-docker-command-spawns-k8s-137-vmm",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/one-docker-command-spawns-k8s-137-vmm.webp"
-	},
-	{
-		"title": "How an OpenTofu Dynamic Provider Loop Dropped Our Production DNS",
-		"link": "https://blog.aicademy.ac/opentofu-dynamic-provider-loop-dns-outage",
-		"pubDate": "2026-12-06T14:39:41.000Z",
-		"slug": "opentofu-dynamic-provider-loop-dns-outage",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/opentofu-dynamic-provider-loop-dns-outage.webp"
 	}
 ]
