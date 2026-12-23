@@ -1,5 +1,19 @@
 [
 	{
+		"title": "The Runner Scale Set Client Config That Causes Race Condition Crashes",
+		"link": "https://blog.aicademy.ac/runner-scale-set-client-config-race-condition-crashes",
+		"pubDate": "2026-12-23T12:33:15.000Z",
+		"slug": "runner-scale-set-client-config-race-condition-crashes",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/runner-scale-set-client-config-race-condition-crashes.webp"
+	},
+	{
+		"title": "Build Bare-Metal GitHub Runners 5x Faster with the Runner Scale Set Client",
+		"link": "https://blog.aicademy.ac/build-bare-metal-github-runners-scale-set-client",
+		"pubDate": "2026-12-22T12:55:44.000Z",
+		"slug": "build-bare-metal-github-runners-scale-set-client",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/build-bare-metal-github-runners-scale-set-client.webp"
+	},
+	{
 		"title": "Why Your Internal Developer Portal Vending Machine Creates Governance Drift",
 		"link": "https://blog.aicademy.ac/why-idp-vending-machine-creates-governance-drift",
 		"pubDate": "2026-12-21T13:23:07.000Z",
@@ -40,19 +54,5 @@
 		"pubDate": "2026-12-11T22:12:18.000Z",
 		"slug": "ena-express-setting-drops-udp-packets-1tbps",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/ena-express-setting-drops-udp-packets-1tbps.webp"
-	},
-	{
-		"title": "How AWS Nitro v7 Delivers 10x Higher ML Inference Capacity",
-		"link": "https://blog.aicademy.ac/how-aws-nitro-v7-delivers-10x-ml-capacity",
-		"pubDate": "2026-12-10T21:06:13.000Z",
-		"slug": "how-aws-nitro-v7-delivers-10x-ml-capacity",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/how-aws-nitro-v7-delivers-10x-ml-capacity.webp"
-	},
-	{
-		"title": "5 Kubernetes ServiceAccount Bindings That Grant Invisible Admin Escalation",
-		"link": "https://blog.aicademy.ac/5-k8s-serviceaccount-bindings-admin-escalation",
-		"pubDate": "2026-12-09T19:12:05.000Z",
-		"slug": "5-k8s-serviceaccount-bindings-admin-escalation",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/5-k8s-serviceaccount-bindings-admin-escalation.webp"
 	}
 ]
