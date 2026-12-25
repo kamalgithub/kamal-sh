@@ -1,5 +1,19 @@
 [
 	{
+		"title": "How an Unhandled SIGTERM Killed 40 In-Flight Pipeline Releases",
+		"link": "https://blog.aicademy.ac/unhandled-sigterm-killed-in-flight-pipeline-releases",
+		"pubDate": "2026-12-25T12:27:17.000Z",
+		"slug": "unhandled-sigterm-killed-in-flight-pipeline-releases",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/unhandled-sigterm-killed-in-flight-pipeline-releases.webp"
+	},
+	{
+		"title": "Why Your Custom GitHub Runner Pools Are Exposing Uncleaned Temporary Secrets",
+		"link": "https://blog.aicademy.ac/audit-custom-github-runner-pools-temporary-secrets",
+		"pubDate": "2026-12-24T12:44:04.000Z",
+		"slug": "audit-custom-github-runner-pools-temporary-secrets",
+		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-custom-github-runner-pools-temporary-secrets.webp"
+	},
+	{
 		"title": "The Runner Scale Set Client Config That Causes Race Condition Crashes",
 		"link": "https://blog.aicademy.ac/runner-scale-set-client-config-race-condition-crashes",
 		"pubDate": "2026-12-23T12:33:15.000Z",
@@ -40,19 +54,5 @@
 		"pubDate": "2026-12-17T11:54:26.000Z",
 		"slug": "unpinned-network-interrupt-tanked-ml-cluster",
 		"thumbnail": "https://blog.aicademy.ac/assets/img/unpinned-network-interrupt-tanked-ml-cluster.webp"
-	},
-	{
-		"title": "Why Your SR-IOV Configuration Is Bottlenecking Nitro v7 (And How to Fix It)",
-		"link": "https://blog.aicademy.ac/audit-sr-iov-configuration-bottlenecking-nitro-v7",
-		"pubDate": "2026-12-16T01:25:44.000Z",
-		"slug": "audit-sr-iov-configuration-bottlenecking-nitro-v7",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/audit-sr-iov-configuration-bottlenecking-nitro-v7.webp"
-	},
-	{
-		"title": "The ENA Express Setting That Silently Drops UDP Packets at 1 Tbps",
-		"link": "https://blog.aicademy.ac/ena-express-setting-drops-udp-packets-1tbps",
-		"pubDate": "2026-12-11T22:12:18.000Z",
-		"slug": "ena-express-setting-drops-udp-packets-1tbps",
-		"thumbnail": "https://blog.aicademy.ac/assets/img/ena-express-setting-drops-udp-packets-1tbps.webp"
 	}
 ]
